@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E Construction Company</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+:root{--brown:#1c1108;--dark:#2a1a0e;--copper:#c47a3a;--sand:#e8d5bd;--cream:#f7efe3}
+body{background:var(--brown);color:var(--cream)}
+nav{position:fixed;top:0;width:100%;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:linear-gradient(to bottom,rgba(28,17,8,.85),transparent)}
+.logo{font-size:21px;font-weight:900;letter-spacing:2px}.logo span{color:var(--copper)}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+.btn{background:var(--copper);color:#fff!important;padding:11px 18px;border-radius:30px;font-weight:bold}
+.hero{height:100vh;position:relative;overflow:hidden;background:var(--brown)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;animation:zoom 6s ease forwards}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
+.overlay{position:absolute;inset:0;background:linear-gradient(to top,var(--brown) 2%,rgba(42,26,14,.55) 45%,rgba(0,0,0,.05));display:flex;flex-direction:column;justify-content:center;padding:0 6%}
+.overlay p{color:var(--sand);letter-spacing:4px;font-weight:bold}
+.overlay h1{font-size:clamp(42px,8vw,88px);line-height:.95;margin:15px 0;text-transform:uppercase}
+.overlay h2{font-weight:normal;max-width:600px;color:#f0e2cf;line-height:1.6}
+.dots{position:absolute;bottom:30px;left:6%;display:flex;gap:8px;z-index:5}
+.dot{width:38px;height:4px;background:#ffffff55;border-radius:10px}.dot.active{background:var(--copper)}
+section{padding:80px 6%;background:linear-gradient(var(--brown),var(--dark))}
+.title{font-size:38px;margin-bottom:10px}.sub{color:var(--sand);opacity:.75;margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#332012;border:1px solid #ffffff14;border-radius:18px;overflow:hidden}
+.card img{width:100%;height:220px;object-fit:cover}
+.card div{padding:20px}.card p{color:#dcc7ab;line-height:1.6;margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;text-align:center;background:var(--copper);color:#fff;padding:45px 6%}
+.stats b{font-size:38px}
+form{display:grid;gap:14px;max-width:650px}
+input,select,textarea{padding:16px;border:1px solid #ffffff22;border-radius:12px;background:#24160b;color:#fff;width:100%}
+button{padding:16px;border:none;border-radius:30px;background:var(--copper);color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.wa{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;padding:15px 20px;border-radius:30px;text-decoration:none;font-weight:bold;z-index:20}
+footer{padding:35px 6%;color:#cbb391;text-align:center;background:var(--brown)}
+@media(max-width:650px){nav a:not(.btn){display:none}.logo{font-size:16px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">E<span>.</span> CONSTRUCTION</div>
+<div><a href="#projects">Projects</a><a href="#services">Services</a><a href="#quote" class="btn">Get a Quote</a></div>
+</nav>
+
+<header class="hero">
+<div class="slide active"><img src="building1.jpg"></div>
+<div class="slide"><img src="building2.jpg"></div>
+<div class="slide"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1600"></div>
+<div class="slide"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600"></div>
+
+<div class="overlay">
+<p>E CONSTRUCTION COMPANY</p>
+<h1 id="heroTitle">We Build<br>Landmarks</h1>
+<h2>Modern buildings, roads and infrastructure built to last for generations.</h2>
+<br><div><a href="#quote" class="btn">Start Your Project</a></div>
+</div>
+<div class="dots"><div class="dot active"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+</header>
+
+<div class="stats">
+<div><b>15+</b><p>Years Experience</p></div>
+<div><b>120+</b><p>Projects Done</p></div>
+<div><b>98%</b><p>Happy Clients</p></div>
+<div><b>50+</b><p>Engineers</p></div>
+</div>
+
+<section id="projects">
+<h2 class="title">Our Projects</h2>
+<p class="sub">Some of the structures we have delivered.</p>
+<div class="grid">
+<div class="card"><img src="building1.jpg"><div><h3>Curved Tower Project</h3><p>Modern commercial building with unique architectural design.</p></div></div>
+<div class="card"><img src="building2.jpg"><div><h3>Curved Tower at Night</h3><p>Warm lighting design that brings the building to life.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1000"><div><h3>Industrial Construction</h3><p>Heavy engineering and structural works.</p></div></div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="title">What We Do</h2>
+<p class="sub">Complete construction solutions from foundation to finishing.</p>
+<div class="grid">
+<div class="card"><div><h3>🏢 Building Construction</h3><p>Houses, hotels, offices, schools and commercial buildings.</p></div></div>
+<div class="card"><div><h3>🛣️ Roads & Bridges</h3><p>Road construction, drainage, bridges and civil works.</p></div></div>
+<div class="card"><div><h3>📐 Design & Engineering</h3><p>Architectural design, structural drawings and supervision.</p></div></div>
+<div class="card"><div><h3>🏗️ Project Management</h3><p>We manage your project from start to completion.</p></div></div>
+</div>
+</section>
+
+<section id="quote">
+<h2 class="title">Get a Free Quote</h2>
+<p class="sub">Tell us about your project and we will contact you.</p>
+<form onsubmit="sendQuote(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" placeholder="Phone Number" required>
+<select id="type"><option>Building Construction</option><option>Road / Bridge</option><option>Renovation</option><option>Design Only</option></select>
+<textarea id="msg" placeholder="Describe your project..."></textarea>
+<button>Send on WhatsApp</button>
+</form>
+</section>
+
+<footer>© 2026 E Construction Company • Port Harcourt, Nigeria</footer>
+<a class="wa" href="https://wa.me/2348000000000" target="_blank">WhatsApp Us</a>
+
+<script>
+let slides=document.querySelectorAll('.slide'),dots=document.querySelectorAll('.dot'),i=0;
+let titles=["We Build<br>Landmarks","Beautiful<br>Day & Night","Strong<br>Foundations","Built For<br>The Future"];
+setInterval(()=>{
+ slides[i].classList.remove('active');dots[i].classList.remove('active');
+ i=(i+1)%slides.length;
+ slides[i].classList.add('active');dots[i].classList.add('active');
+ document.getElementById('heroTitle').innerHTML=titles[i];
+},4000);
+
+function sendQuote(e){
+ e.preventDefault();
+ let text=`Hello E Construction Company,%0AName: ${name.value}%0APhone: ${phone.value}%0AProject: ${type.value}%0ADetails: ${msg.value}`;
+ window.open(`https://wa.me/2348000000000?text=${text}`,'_blank');
+}
+</script>
+</body>
+</html>
